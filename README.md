@@ -4,6 +4,8 @@ An analysis of Kenya's public procurement awards using open-contracting (OCDS) d
 
 > **Disclaimer:** red flags are risk indicators for review, not evidence of wrongdoing. Every flagged award should be checked against the source tender documents.
 
+**Start here:** [PPDA_ANALYSIS_with_SQL.ipynb](PPDA_ANALYSIS_with_SQL.ipynb) is the fuller notebook, with the Python analysis followed by SQL on the 2026 data. [PPDA ANALYSIS.ipynb](PPDA%20ANALYSIS.ipynb) is the Python-only version.
+
 ## Why this project
 
 Public procurement is a large share of government spending and a well-known corruption risk. This project asks:
@@ -118,8 +120,8 @@ Schedule: daily digest (08:00 Nairobi) and weekly digest (Mondays 08:00 Nairobi)
 
 | Item | Description |
 |---|---|
-| `PPDA_ANALYSIS.ipynb` | The analysis notebook: cleaning, concentration, procurement methods, value outliers and data-quality checks |
-| Insights & verification SQL doc | Insights, eight recommendations, verification queries (V1–V12) and a reusable `award_red_flags` view |
+| `PPDA ANALYSIS.ipynb` | The analysis notebook: cleaning, concentration, procurement methods, value outliers and data-quality checks |
+| `PPDA_ANALYSIS_with_SQL.ipynb` | The same analysis plus a SQL section on the 2026 data |
 
 ## Data
 
@@ -132,9 +134,8 @@ The raw data isn't included in this repository because of its size. Download it 
 ## How to reproduce
 
 1. Download the Kenya PPRA OCDS tables from the data registry.
-2. Open `PPDA_ANALYSIS.ipynb` in Jupyter and update the data paths at the top.
+2. Open `PPDA_ANALYSIS_with_SQL.ipynb` in Jupyter and update the data paths at the top.
 3. Run all cells to reproduce the tables and findings above.
-4. Run the verification SQL against the same tables to check each result independently.
 
 ## Tools
 
@@ -158,6 +159,6 @@ Python (pandas, matplotlib, seaborn) · SQL · Google Sheets · Zapier · Gmail
 **Ramadhan Nagib**, Procurement & Logistics Management student, Multimedia University of Kenya
 [LinkedIn](https://linkedin.com/in/RamadhanNagib)
 
-## License
+## Data terms
 
-Add a license before publishing (for example MIT for the code). The PPRA data is subject to the source's own terms.
+The PPRA data is subject to the source's own terms.
